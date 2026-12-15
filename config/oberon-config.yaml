@@ -1,0 +1,9 @@
+# /etc/oberon-config.yaml — GPU governor limits used with all 40 CUs enabled.
+# 40 CUs at 1500 MHz / 900 mV ran cooler and drew less than 24 CUs at 2100 MHz / 1050 mV.
+opps:
+  - frequency:
+    - min: 1000
+    - max: 1500
+  - voltage:
+    - min: 700
+    - max: 900

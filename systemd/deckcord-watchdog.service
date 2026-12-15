@@ -1,0 +1,12 @@
+[Unit]
+Description=Deckcord watchdog: restart Decky if the Discord tab goes missing
+After=plugin_loader.service
+
+[Service]
+Type=simple
+Restart=always
+RestartSec=10
+ExecStart=/usr/local/bin/deckcord-watchdog.sh
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,12 @@
+[Unit]
+Description=BC-250 re-apply 8-core unlock after cold boot (one warm reboot max)
+After=local-fs.target dbus.service
+Before=display-manager.service
+ConditionPathExists=/usr/local/bin/bc250-cu-live-manager.sh
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/bc250-core-autounlock.sh
+
+[Install]
+WantedBy=multi-user.target
