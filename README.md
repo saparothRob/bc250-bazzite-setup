@@ -9,7 +9,9 @@ projects. See [Credits](#credits).
 > ⚠️ Unlocking cores/CUs, changing GPU limits and loading ACPI tables can make a board unstable.
 > Keep an older Bazzite deployment pinned (`sudo ostree admin pin 0`) before you start.
 
-![Discord in the PS menu: in a call](screenshots/call.png)
+> **Looking for the Discord-in-the-PS-menu plugin?** It works on any Decky device (Steam Deck, Ally,
+> Legion Go, SteamOS/Bazzite PCs) and lives in its own repo:
+> **[saparothRob/Deckcord](https://github.com/saparothRob/Deckcord)**.
 
 ## What's in here
 
@@ -27,18 +29,9 @@ projects. See [Credits](#credits).
 
 ## Discord menu
 
-<p>
-<img src="screenshots/call.png" width="230" alt="In a call">
-<img src="screenshots/servers.png" width="230" alt="Change channel: servers">
-<img src="screenshots/channels.png" width="230" alt="Voice channels by category">
-<img src="screenshots/settings.png" width="230" alt="Voice settings and mic test">
-</p>
-
-*(Screenshots use demo data.)*
-
-Install: build the [`ps5-menu` branch](https://github.com/saparothRob/Deckcord/tree/ps5-menu) of the
-Deckcord fork (`pnpm i && pnpm build`), copy `dist/`, `main.py`, `plugin.json`, `package.json` and the
-contents of `defaults/` into `~/homebrew/plugins/Deckcord/` (root-owned), then restart `plugin_loader`.
+See **[saparothRob/Deckcord](https://github.com/saparothRob/Deckcord)** for screenshots and install
+(one URL in Decky's developer settings). This repo only adds the `deckcord-watchdog` service, which
+brings Discord back if Steam restarts.
 
 ## Install the boot services
 
