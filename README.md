@@ -17,7 +17,8 @@ projects. See [Credits](#credits).
 
 | Area | What it does | Files |
 |---|---|---|
-| **Discord in the PS menu** | Discord voice + text right in Steam's main (PS-button) menu, not the Decky sidebar. Joined-call view, servers/channels in Discord's own category order, text channels in their own section, voice settings with a mic test | [Deckcord fork, `ps5-menu` branch](https://github.com/saparothRob/Deckcord/tree/ps5-menu) |
+| **Discord in the PS menu** | Discord voice + text right in Steam's main (PS-button) menu, not the Decky sidebar: full-screen stream watching, Go Live, friends/DM calls, quick replies, per-person volume, DualSense mute button, controller battery toasts. Joined-call view, servers/channels in Discord's own category order, text channels in their own section, voice settings with a mic test | [Deckcord fork, `ps5-menu` branch](https://github.com/saparothRob/Deckcord/tree/ps5-menu) |
+| **Password-free plugin updates** | One-time install of a root-owned helper + narrow sudo rule that installs only the staged Deckcord files (backups, syntax check, Decky restart). Trade-off: the plugin runs as root, so this is effectively root for your user | `scripts/install-sudo-helper.sh` |
 | **Discord reliability** | Watchdog that brings Discord back if Steam restarts, mic re-attach fixes | `scripts/deckcord-watchdog.sh`, `systemd/deckcord-watchdog.service` |
 | **8-core CPU unlock** | Re-applies the 6→8 core unlock automatically after a cold boot (one extra warm reboot) | `scripts/bc250-core-autounlock.sh`, `systemd/bc250-core-autounlock.service` |
 | **40 CU GPU unlock** | Live 24→40 CU unlock at boot, plus tuned governor limits | `config/bc250-cu-live-manager.conf`, `config/oberon-config.yaml` |
